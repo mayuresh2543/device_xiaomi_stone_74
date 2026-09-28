@@ -135,6 +135,7 @@ ro.vendor.bluetooth.wipower=false
 ro.bluetooth.powerstats.disable=true
 
 # Blurs
+debug.renderengine.blur_algorithm=kawase_darkmoon
 ro.surface_flinger.supports_background_blur=1
 
 # Display
