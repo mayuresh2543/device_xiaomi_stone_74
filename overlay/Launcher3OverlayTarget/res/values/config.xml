@@ -11,4 +11,7 @@
 
     <dimen name="max_depth_blur_radius_enhanced">15dp</dimen>
 
+    <!-- Whether to enable background and window blur across the entire launcher -->
+    <bool name="config_enableLauncherBlur">false</bool>
+
 </resources>
