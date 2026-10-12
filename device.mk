@@ -139,6 +139,10 @@ PRODUCT_DEXPREOPT_SPEED_APPS += \
     Settings \
     TeleService
 
+# Circle to Search support
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/configs/c2s/contextual_search.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/contextual_search.xml
+
 # DebugFS
 PRODUCT_SET_DEBUGFS_RESTRICTIONS := true
 
